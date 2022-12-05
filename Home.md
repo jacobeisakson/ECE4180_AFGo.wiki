@@ -5,7 +5,7 @@ Team members: Jacob Isakson, Carson Brown, Cody Borovsky
 ## Parts List
 | Part  | Description | Link |
 | ------------- | ------------- | ------------- |
-| mbed NXP LPC1768 | mbed Microcontroller  |  |
+| mbed NXP LPC1768 | mbed Microcontroller  | [sparkfun](https://www.sparkfun.com/products/9564) |
 | Content Cell  | Content Cell  | Content Cell  |
 
 ## Flowchart and Schematic
