@@ -3,6 +3,11 @@ Team members: Jacob Isakson, Carson Brown, Cody Borovsky
 ## Introduction
 
 ## Parts List
+| Part  | Description | Link |
+| ------------- | ------------- | ------------- |
+| Content Cell  | Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  | Content Cell  |
+
 ## Flowchart and Schematic
 Flowchart:
 
@@ -19,5 +24,5 @@ main.ccp for mbed
 ## C# Code
 All source code is included in this repository. Run it by importing the repository into Visual Studio. Make sure to build the solution file.
 
-## Future Improvements:
+## Additional Notes:
 
