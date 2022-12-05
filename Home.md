@@ -1,4 +1,5 @@
 # Portable Function Generator
+
 Team members: Jacob Isakson, Carson Brown, Cody Borovsky
 ## Introduction
 
