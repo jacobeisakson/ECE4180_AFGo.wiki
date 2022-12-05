@@ -3,7 +3,7 @@ Team members: Jacob Isakson, Carson Brown, Cody Borovsky
 ## Introduction
 
 ## Parts List
-## Schematics
+## Flowchart and Schematic
 ![](https://github.com/jacobeisakson/ECE4180_AFGo/blob/master/Hardware/hardware_sch_v1.PNG)
 ## Case Design
 ## Mbed Code
