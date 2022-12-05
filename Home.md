@@ -5,8 +5,13 @@ Team members: Jacob Isakson, Carson Brown, Cody Borovsky
 ## Parts List
 | Part  | Description | Link |
 | ------------- | ------------- | ------------- |
-| mbed NXP LPC1768 | mbed Microcontroller  | [sparkfun](https://www.sparkfun.com/products/9564) |
-| Content Cell  | Content Cell  | Content Cell  |
+| mbed Microcontroller | mbed NXP LPC1768  | [sparkfun](https://www.sparkfun.com/products/9564) |
+| ACEIRMC DC Step-up Converter | Boost Converter | [amazon](https://www.amazon.com/Aceirmc-Current-Converter-Adjustable-Regulator/dp/B082XQC2DS) |
+| LM555 Timer | LM555CN/NOPB | [digikey](https://www.digikey.com/en/products/detail/texas-instruments/LM555CN-NOPB/6575) |
+| TL071 Op Amp | TL071CP | [digikey](https://www.digikey.com/en/products/detail/texas-instruments/TL071CP/378372) |
+| RPG | SparkFun Qwiic Twist Rotary Encoder| [sparkfun](https://www.sparkfun.com/products/15083) |
+| Speaker | Speaker - PCB Mount| [sparkfun](https://www.sparkfun.com/products/11089)  |
+| uLCD | uLCD-144-G2 GFX| [sparkfun](https://www.sparkfun.com/products/11377)
 
 ## Flowchart and Schematic
 Flowchart:
