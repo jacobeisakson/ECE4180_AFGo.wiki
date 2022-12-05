@@ -3,7 +3,7 @@ Team members: Jacob Isakson, Carson Brown, Cody Borovsky
 ## Introduction
 
 ## Parts List
-Note that resistors, capacitors, and diodes are not listed in the part list, as they are common components.
+Note that batteries, resistors, capacitors, and diodes are not listed in the part list, as they are common components.
 | Part  | Description | Link |
 | ------------- | ------------- | ------------- |
 | mbed Microcontroller | mbed NXP LPC1768  | [sparkfun](https://www.sparkfun.com/products/9564) |
