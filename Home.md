@@ -1,4 +1,4 @@
-# <pre>Portable Function Generator      <img src="https://github.com/jacobeisakson/ECE4180_AFGo/blob/master/Graphics/app_icon.png" width = 5% heigh = 5%>
+<pre>#Portable Function Generator      <img src="https://github.com/jacobeisakson/ECE4180_AFGo/blob/master/Graphics/app_icon.png" width = 5% heigh = 5%>
 
 Team members: Jacob Isakson, Carson Brown, Cody Borovsky
 ## Introduction
