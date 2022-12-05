@@ -4,13 +4,9 @@ Team members: Jacob Isakson, Carson Brown, Cody Borovsky
 
 ## Parts List
 ## Flowchart and Schematic
--------------------------
-Flowchart:
--------------------------
+### Flowchart:
 ![](https://github.com/jacobeisakson/ECE4180_AFGo/blob/master/Hardware/AFGo_connections_graphic.PNG)
--------------------------
-Schematic:
--------------------------
+### Schematic:
 ![](https://github.com/jacobeisakson/ECE4180_AFGo/blob/master/Hardware/hardware_sch_v1.PNG)
 ## Case Design
 ## Mbed Code
