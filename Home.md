@@ -4,7 +4,7 @@ Team members: Jacob Isakson, Carson Brown, Cody Borovsky
 
 ## Parts List
 ## Schematics
-
+![](https://github.com/jacobeisakson/ECE4180_AFGo/blob/master/Hardware/hardware_sch_v1.PNG)
 ## Case Design
 ## Mbed Code
 main.ccp for mbed
