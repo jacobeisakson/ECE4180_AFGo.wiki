@@ -1,5 +1,3 @@
-![](https://github.com/jacobeisakson/ECE4180_AFGo/blob/master/Graphics/app_icon.png)
-
 # Portable Function Generator
 
 Team members: Jacob Isakson, Carson Brown, Cody Borovsky
