@@ -36,3 +36,5 @@ All source code is included in this repository. Run it by importing the reposito
 
 ## Additional Notes:
 * The 9V battery can be replaced by a higher voltage battery (such as an 11.1V LiIon battery pack), as this will allow for higher current applications. The filters and negative voltage rail should still function correctly, even with a higher voltage battery.
+
+* The frequency of the waveform will change the amount of memory used to create the waveform. This results in long waveform generation times for low frequency signals. This can be improved if buffers are not used to control the frequency.
