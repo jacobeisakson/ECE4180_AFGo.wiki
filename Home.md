@@ -32,4 +32,4 @@ main.ccp for mbed
 All source code is included in this repository. Run it by importing the repository into Visual Studio. Make sure to build the solution file.
 
 ## Additional Notes:
-
+* The 9V battery can be replaced by a higher voltage battery (such as an 11.1V LiIon battery pack), as this will allow for higher current applications. The filters and negative voltage rail should still function correctly, even with a higher voltage battery.
