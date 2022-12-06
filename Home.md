@@ -33,6 +33,7 @@ main.ccp for mbed
 
 ## C# Code
 All source code is included in this repository. Run it by importing the repository into Visual Studio. Make sure to build the solution file.
+[C# GUI Code](https://github.com/jacobeisakson/ECE4180_AFGo)
 
 
 ## Additional Notes:
