@@ -2,6 +2,9 @@
 
 Team members: Jacob Isakson, Carson Brown, Cody Borovsky
 ## Introduction
+Arbitrary Function Generators (AFG) are devices that generate and produce a variety of standard waveforms. They allow the user to change certain characteristics of the outputted waveform, without needing to implement the hardware themselves. A portable AFG allows the user to perform the above actions without being connected to a standard outlet connection for power. Instead, they utilize a battery cell or battery pack to supply the waveform's needed power.
+
+This github page will describe the parts, code, and hardware necessary to create a portable AFG using the mbed NXP LPC1768 microcontroller.
 
 ## Parts List
 Note that batteries, resistors, capacitors, and diodes are not listed in the part list, as they are common components.
