@@ -30,7 +30,8 @@ Schematic:
 ## Case Design
 
 Bottom Piece:
-<img src = "https://github.com/jacobeisakson/ECE4180_AFGo/blob/master/Graphics/bottom_case_image.png" width = 20% heigh = 20%>
+
+<img src = "https://github.com/jacobeisakson/ECE4180_AFGo/blob/master/Graphics/bottom_case_image.png" width = 30% heigh = 30%>
 
 ## Mbed Code
 main.ccp for mbed
