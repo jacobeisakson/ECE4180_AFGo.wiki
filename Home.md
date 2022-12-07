@@ -28,6 +28,10 @@ Schematic:
 
 ![](https://github.com/jacobeisakson/ECE4180_AFGo/blob/master/Hardware/schematic_image.PNG)
 ## Case Design
+
+Bottom Piece:
+
+
 ## Mbed Code
 main.ccp for mbed
 
