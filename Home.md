@@ -30,7 +30,7 @@ Schematic:
 ## Case Design
 
 Bottom Piece:
-
+![](https://github.com/jacobeisakson/ECE4180_AFGo/blob/master/Graphics/bottom_case_image.png)
 
 ## Mbed Code
 main.ccp for mbed
