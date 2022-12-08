@@ -29,9 +29,9 @@ Schematic:
 ![](https://github.com/jacobeisakson/ECE4180_AFGo/blob/master/Hardware/schematic_image.PNG)
 ## Case Design
 
-| Bottom | Inside look | Outside |
+| Bottom | Outside | Inside look |
 | ------------- | ------------- | ------------- |
-| <img src = "https://github.com/jacobeisakson/ECE4180_AFGo/blob/master/Graphics/bottom_case_image.png" width = 20% heigh = 20%> |  <img src = "https://github.com/jacobeisakson/ECE4180_AFGo/blob/master/Graphics/box1.png" width = 20% heigh = 20%> | <img src = "https://github.com/jacobeisakson/ECE4180_AFGo/blob/master/Graphics/box3.png" width = 20% heigh = 20%> |
+| <img src = "https://github.com/jacobeisakson/ECE4180_AFGo/blob/master/Graphics/bottom_case_image.png" width = 50% heigh = 50%> |  <img src = "https://github.com/jacobeisakson/ECE4180_AFGo/blob/master/Graphics/box1.png" width = 50% heigh = 50%> | <img src = "https://github.com/jacobeisakson/ECE4180_AFGo/blob/master/Graphics/box3.png" width = 50% heigh = 50%> |
 
 
 ## Mbed Code
