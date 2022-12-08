@@ -31,7 +31,7 @@ Schematic:
 
 | Bottom | Outside | Inside look |
 | ------------- | ------------- | ------------- |
-| <img src = "https://github.com/jacobeisakson/ECE4180_AFGo/blob/master/Graphics/bottom_case_image.png" width = 50% heigh = 50%> |  <img src = "https://github.com/jacobeisakson/ECE4180_AFGo/blob/master/Graphics/box1.png" width = 50% heigh = 50%> | <img src = "https://github.com/jacobeisakson/ECE4180_AFGo/blob/master/Graphics/box3.png" width = 50% heigh = 50%> |
+| <img src = "https://github.com/jacobeisakson/ECE4180_AFGo/blob/master/Graphics/bottom_case_image.png" width = 70% heigh = 70%> |  <img src = "https://github.com/jacobeisakson/ECE4180_AFGo/blob/master/Graphics/box1.png" width = 70% heigh = 70%> | <img src = "https://github.com/jacobeisakson/ECE4180_AFGo/blob/master/Graphics/box3.png" width = 70% heigh = 70%> |
 
 
 ## Mbed Code
