@@ -42,6 +42,8 @@ Schematic:
 ![](https://github.com/jacobeisakson/ECE4180_AFGo/blob/master/Hardware/schematic_image.PNG)
 ## Case Design
 
+.stl files can be found here for printing the ABS case:  [Hardware](https://github.com/jacobeisakson/ECE4180_AFGo/tree/master/Hardware)
+
 <img src = "https://github.com/jacobeisakson/ECE4180_AFGo/blob/master/Graphics/waveform.png" width = 40% heigh = 40%>
 
 ------------------------------------------------------------------------------------
