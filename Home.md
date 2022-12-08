@@ -7,7 +7,7 @@ Arbitrary Function Generators (AFG) are devices that generate and produce a vari
 This github page will describe the parts, code, and hardware necessary to create a portable AFG using the mbed NXP LPC1768 microcontroller.
 
 ## Parts List
-Note that batteries, resistors, capacitors, and diodes are not listed in the part list, as they are common components.
+Note that batteries, resistors, capacitors, diodes, and switches are not listed in the part list, as they are common components.
 | Part  | Description | Link |
 | ------------- | ------------- | ------------- |
 | mbed Microcontroller | mbed NXP LPC1768  | [sparkfun](https://www.sparkfun.com/products/9564) |
@@ -45,6 +45,9 @@ All source code is included in this repository. Run it by importing the reposito
 [C# GUI Code](https://github.com/jacobeisakson/ECE4180_AFGo)
 
 ## Videos
+Below is a video showing some quick capabilities of the instrument.
+
+[quick video](https://youtu.be/uYaft2ZmaaE)
 
 ## Additional Notes:
 * The 9V battery can be replaced by a higher voltage battery (such as an 11.1V LiIon battery pack), as this will allow for higher current applications. The filters and negative voltage rail should still function correctly, even with a higher voltage battery. Also note that the mbed's VIN takes a maximum of 9V and will need a voltage regulator between the battery pack for this to work.
