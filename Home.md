@@ -37,7 +37,7 @@ Schematic:
 ## Mbed Code
 main.ccp for mbed
 
-[mbed C++ Code](https://github.com/jacobeisakson/ECE4180_AFGo/tree/master/mbed%20Code)
+[mbed C++ Code](https://os.mbed.com/users/carsonbrown27/code/Project/)
 
 ## C# Code
 All source code is included in this repository. Run it by importing the repository into Visual Studio. Make sure to build the solution file.
