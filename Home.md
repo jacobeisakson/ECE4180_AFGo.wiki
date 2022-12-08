@@ -1,7 +1,5 @@
 # Portable Function Generator (AFGo):
-Team members: Jacob Isakson, Carson Brown, Cody Borovsky
-
-<img src="https://github.com/jacobeisakson/ECE4180_AFGo/blob/master/Graphics/app_icon2.PNG" width = 5% height = 5%>
+Team members: Jacob Isakson, Carson Brown, Cody Borovsky nbsp; nbsp; <img src="https://github.com/jacobeisakson/ECE4180_AFGo/blob/master/Graphics/app_icon2.PNG" width = 5% height = 5%>
 
 ## Project Description
 Arbitrary Function Generators (AFG) are devices that generate and produce a variety of standard waveforms. They allow the user to change certain characteristics of the outputted waveform, without needing to implement the hardware themselves. A portable AFG allows the user to perform the above actions without being connected to a standard outlet connection for power. Instead, they utilize a battery cell or battery pack to supply the waveform's needed power.
