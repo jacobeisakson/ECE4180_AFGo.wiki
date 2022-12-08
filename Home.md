@@ -37,7 +37,7 @@ Schematic:
 ![](https://github.com/jacobeisakson/ECE4180_AFGo/blob/master/Hardware/schematic_image.PNG)
 ## Case Design
 
-<img src = "https://github.com/jacobeisakson/ECE4180_AFGo/blob/master/Graphics/waveform.png" width = 70% heigh = 70%>
+<img src = "https://github.com/jacobeisakson/ECE4180_AFGo/blob/master/Graphics/waveform.png" width = 40% heigh = 40%>
 
 
 | Bottom | Outside | Inside look |
