@@ -31,6 +31,7 @@ Flowchart:
 
 ![](https://github.com/jacobeisakson/ECE4180_AFGo/blob/master/Hardware/AFGo_connections_graphic.PNG)
 
+------------------------------------------------------------------------------------
 
 Schematic:
 
