@@ -7,11 +7,11 @@ Arbitrary Function Generators (AFG) are devices that generate and produce a vari
 This github page will describe the parts, code, and hardware necessary to create a portable AFG using the mbed NXP LPC1768 microcontroller.
 
 ## Specifications
-*Amplitude: -5-5V
-*Offset: -5-5V
-*Frequency: 10-20,000Hz
-*Duty cycle control on select waveforms
-*All in a compact, portable case for field applications
+* Amplitude: -5-5V
+* Offset: -5-5V
+* Frequency: 10-20,000Hz
+* Duty cycle control on select waveforms
+* All in a compact, portable case for field applications
 
 
 ## Parts List
