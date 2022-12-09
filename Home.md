@@ -28,7 +28,9 @@ Note that batteries, resistors, capacitors, diodes, switches, and mounting mater
 | TL071 Op Amp | TL071CP | [digikey](https://www.digikey.com/en/products/detail/texas-instruments/TL071CP/378372) |
 | RPG | SparkFun Qwiic Twist Rotary Encoder| [sparkfun](https://www.sparkfun.com/products/15083) |
 | Speaker | Speaker - PCB Mount| [sparkfun](https://www.sparkfun.com/products/11089)  |
-| uLCD | uLCD-144-G2 GFX| [sparkfun](https://www.sparkfun.com/products/11377)
+| uLCD | uLCD-144-G2 GFX| [sparkfun](https://www.sparkfun.com/products/11377) |
+| 5V Regulator | L7805 | [digikey](https://www.digikey.com/en/products/detail/stmicroelectronics/L7805CV/585964) |
+| 3.3V Regulator | LD1117 | [digikey](https://www.digikey.com/en/products/detail/stmicroelectronics/LD1117V33-DG/3028553) |
 
 ## Flowchart and Schematic
 Flowchart:
