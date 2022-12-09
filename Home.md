@@ -49,7 +49,7 @@ Schematic:
 
 .stl files can be found here for printing the ABS case:  [Hardware](https://github.com/jacobeisakson/ECE4180_AFGo/tree/master/Hardware)
 
-<script src="https://github.com/jacobeisakson/ECE4180_AFGo/blob/master/Hardware/AFG%20Case%20Back.STL"></script>
+<script src="https://github.com/jacobeisakson/ECE4180_AFGo/blob/master/Hardware/AFG%20Case%20Back.stl"></script>
 
 
 
