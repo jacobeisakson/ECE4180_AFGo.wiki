@@ -2,7 +2,7 @@
 Team members: Jacob Isakson, Carson Brown, Cody Borovsky
 
 
-<img src="https://embed.github.com/view/3d/jacobeisakson/ECE4180_AFGo/blob/master/Graphics/app_icon2.PNG" width = 5% height = 5%>
+<img src="https://github.com/jacobeisakson/ECE4180_AFGo/blob/master/Graphics/app_icon2.PNG" width = 5% height = 5%>
 
 
 ## Project Description
@@ -49,8 +49,7 @@ Schematic:
 
 .stl files can be found here for printing the ABS case:  [Hardware](https://github.com/jacobeisakson/ECE4180_AFGo/tree/master/Hardware)
 
-<script src="https://github.com/jacobeisakson/ECE4180_AFGo/blob/master/Hardware/AFG%20Case%20Back.stl"></script>
-
+<script src="https://embed.github.com/view/3d/jacobeisakson/ECE4180_AFGo/blob/master/Hardware/AFG%20Case%20Back.STL"></script>
 
 
 <img src = "https://github.com/jacobeisakson/ECE4180_AFGo/blob/master/Graphics/waveform.png" width = 40% heigh = 40%>
