@@ -42,7 +42,7 @@ Flowchart:
 
 Schematic:
 
-![](https://github.com/jacobeisakson/ECE4180_AFGo/blob/master/Graphics/schematic_image2.PNG)
+![](https://github.com/jacobeisakson/ECE4180_AFGo/blob/master/Graphics/schematic_image_v2.PNG)
 ## Case Design
 
 .stl files can be found here for printing the ABS case:  [Hardware](https://github.com/jacobeisakson/ECE4180_AFGo/tree/master/Hardware)
