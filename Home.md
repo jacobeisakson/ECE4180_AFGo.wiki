@@ -42,7 +42,7 @@ Flowchart:
 
 Schematic:
 
-Schematic files for Kicad 6.0 can be found here: [Hardware](https://github.com/jacobeisakson/ECE4180_AFGo/tree/master/Hardware)
+.sch files for Kicad 6.0 can be found here: [Hardware](https://github.com/jacobeisakson/ECE4180_AFGo/tree/master/Hardware)
 
 ![](https://github.com/jacobeisakson/ECE4180_AFGo/blob/master/Graphics/schematic_image_v2.PNG)
 ## Case Design
