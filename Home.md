@@ -72,13 +72,18 @@ All source code is included in this repository. Run it by importing the reposito
 
 [C# GUI Code](https://github.com/jacobeisakson/ECE4180_AFGo)
 
-## Video Demo
+## Controls
 Below is a video showing some quick capabilities of the instrument. Let's quickly cover how to use the instrument:
 * The first button rotates through the waveform pages
 * The second button rotates your selected value (Amplitude, Frequency, etc.)
 * Turning the RPG will change the value
 * The third button changes your decimal place in order to change values easier
 * The switch prevents a computer and battery powering the mbed at the same time (switch OFF when connected to PC | ON otherwise)
+
+* Once you have the desired settings, push the RPG to start waveform generation. The button color will change to red and the speaker will play a tone when the waveform is ready.
+* Press the RPG again to start outputting the waveform. Press the RPG a third time to stop the output.
+
+Thus, the AFG follows a "generate -> start -> stop" pattern that repeats.
 
 [quick video](https://youtu.be/uYaft2ZmaaE)
 
