@@ -2,7 +2,7 @@
 Team members: Jacob Isakson, Carson Brown, Cody Borovsky
 
 
-<img src="https://github.com/jacobeisakson/ECE4180_AFGo/blob/master/Graphics/app_icon2.PNG" width = 5% height = 5%>
+<img src="https://embed.github.com/view/3d/jacobeisakson/ECE4180_AFGo/blob/master/Graphics/app_icon2.PNG" width = 5% height = 5%>
 
 
 ## Project Description
