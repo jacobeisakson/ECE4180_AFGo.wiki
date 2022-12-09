@@ -85,6 +85,6 @@ Below is a video showing some quick capabilities of the instrument. Let's quickl
 Thus, the AFG follows a "generate -> start -> stop" pattern that repeats. Here is a quick demo video showing the operation of the instrument:  [demo video](https://youtu.be/uYaft2ZmaaE)
 
 ## Additional Notes:
-* The 9V battery can be replaced by a higher voltage battery (such as an 11.1V LiIon battery pack), as this will allow for higher current applications. The filters and negative voltage rail should still function correctly, even with a higher voltage battery. Also note that the mbed's VIN takes a maximum of 9V and will need a voltage regulator between the battery pack for this to work.
+* The 9V batteries can be replaced by a higher voltage battery (such as an 11.1V LiIon battery pack), as this will allow for higher current applications. The filters and negative voltage rail should still function correctly, even with a higher voltage battery. Also note that the mbed's VIN takes a maximum of 9V and will need a voltage regulator between the battery pack for this to work.
 
 * The frequency of the waveform will change the amount of memory used to create the waveform. This results in long waveform generation times for low frequency signals. This can be improved if buffers are not used to control the frequency.
