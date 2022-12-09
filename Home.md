@@ -82,7 +82,9 @@ Below is a video showing some quick capabilities of the instrument. Let's quickl
 * Once you have the desired settings, push the RPG to start waveform generation. The button color will change to red and the speaker will play a tone when the waveform is ready.
 * Press the RPG again to start outputting the waveform. Press the RPG a third time to stop the output.
 
-Thus, the AFG follows a "generate -> start -> stop" pattern that repeats. Here is a quick demo video showing the operation of the instrument:  [demo video](https://youtu.be/uYaft2ZmaaE)
+Thus, the AFG follows a "generate -> start -> stop" pattern that repeats. Here is a quick demo video showing the operation of the instrument:  [demo video](https://www.youtube.com/watch?v=dQw4w9WgXcQ)
+
+Ok...here is an actual video: [demo video 2](https://youtu.be/uYaft2ZmaaE)
 
 ## Additional Notes:
 * The 9V batteries can be replaced by a higher voltage battery (such as an 11.1V LiIon battery pack), as this will allow for higher current applications. The filters and negative voltage rail should still function correctly, even with a higher voltage battery. Also note that the mbed's VIN takes a maximum of 9V and will need a voltage regulator between the battery pack for this to work.
