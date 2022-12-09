@@ -36,13 +36,13 @@ Note that batteries, resistors, capacitors, diodes, switches, and mounting mater
 ## Flowchart and Schematic
 Flowchart:
 
-![](https://github.com/jacobeisakson/ECE4180_AFGo/blob/master/Hardware/AFGo_connections_graphic.PNG)
+![](https://github.com/jacobeisakson/ECE4180_AFGo/blob/master/Graphics/AFGo_connections_graphic.PNG)
 
 ------------------------------------------------------------------------------------
 
 Schematic:
 
-![](https://github.com/jacobeisakson/ECE4180_AFGo/blob/master/Hardware/schematic_image.PNG)
+![](https://github.com/jacobeisakson/ECE4180_AFGo/blob/master/Graphics/schematic_image2.PNG)
 ## Case Design
 
 .stl files can be found here for printing the ABS case:  [Hardware](https://github.com/jacobeisakson/ECE4180_AFGo/tree/master/Hardware)
