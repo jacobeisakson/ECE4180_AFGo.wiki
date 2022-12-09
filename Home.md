@@ -11,15 +11,16 @@ Arbitrary Function Generators (AFG) are devices that generate and produce a vari
 This github page will describe the parts, code, and hardware necessary to create a portable AFG using the mbed NXP LPC1768 microcontroller.
 
 ## Specifications
-* Amplitude: -5-5V
-* Offset: -5-5V
-* Frequency: 10-20,000Hz
+* Amplitude: -5-5 V
+* Offset: -5-5 V
+* Frequency: 10-20,000 Hz
 * Duty cycle control on select waveforms
-* All in a compact, portable case for field applications
+* Optional compact, portable case for field applications
 
 
 ## Parts List
-Note that batteries, resistors, capacitors, diodes, switches, and mounting materials are not listed in the part list, as they are common components.
+Note that batteries, resistors, capacitors, diodes, switches, and mounting materials are not listed in the part list, as they are common components (and subjective to personal preference). However, we suggested panel mount components. This way, they can easily be mounted to the case by drilling holes in the front panel.
+
 | Part  | Description | Link |
 | ------------- | ------------- | ------------- |
 | mbed Microcontroller | mbed NXP LPC1768  | [sparkfun](https://www.sparkfun.com/products/9564) |
