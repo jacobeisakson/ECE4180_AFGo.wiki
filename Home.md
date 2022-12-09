@@ -19,7 +19,7 @@ This github page will describe the parts, code, and hardware necessary to create
 
 
 ## Parts List
-Note that batteries, resistors, capacitors, diodes, switches, and mounting materials are not listed in the part list, as they are common components (and subjective to personal preference). However, we suggested panel mount components. This way, they can easily be mounted to the case by drilling holes in the front panel.
+Note that batteries, resistors, capacitors, diodes, switches, and mounting materials are not listed in the part list, as they are common components (and subjective to personal preference). However, we suggest panel mount components. This way, they can easily be mounted to the case by drilling holes into the front panel.
 
 | Part  | Description | Link |
 | ------------- | ------------- | ------------- |
