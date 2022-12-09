@@ -36,7 +36,7 @@ Note that batteries, resistors, capacitors, diodes, switches, and mounting mater
 ## Flowchart and Schematic
 Flowchart:
 
-![](https://github.com/jacobeisakson/ECE4180_AFGo/blob/master/Graphics/AFGo_connections_graphic.PNG)
+![](https://github.com/jacobeisakson/ECE4180_AFGo/master/Graphics/AFGo_connections_graphic.PNG)
 
 ------------------------------------------------------------------------------------
 
