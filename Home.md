@@ -60,7 +60,7 @@ Schematic:
 
 For when you're at a bench, you can connect to a PC to power the mbed. The mbed can now be controlled using the AFGo GUI. Just enter your waveform settings, generate the waveform, and hit output.
 
-
+![](https://github.com/jacobeisakson/ECE4180_AFGo/blob/master/Graphics/AFGo_app_image.PNG)
 
 ## Mbed Code
 main.ccp for mbed
